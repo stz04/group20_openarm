@@ -1,0 +1,23 @@
+[1.152s] Invoking command in '/home/mjy/openarm_ws_1/src/openarm_joint_state_pkg': PYTHONPATH=/home/mjy/openarm_ws_1/install/openarm_joint_state_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/openarm_joint_state_pkg build --build-base /home/mjy/openarm_ws_1/build/openarm_joint_state_pkg/build install --prefix /home/mjy/openarm_ws_1/install/openarm_joint_state_pkg --record /home/mjy/openarm_ws_1/build/openarm_joint_state_pkg/install.log --single-version-externally-managed
+[1.511s] running egg_info
+[1.513s] writing ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/PKG-INFO
+[1.518s] writing dependency_links to ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/dependency_links.txt
+[1.518s] writing entry points to ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/entry_points.txt
+[1.518s] writing requirements to ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/requires.txt
+[1.518s] writing top-level names to ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/top_level.txt
+[1.528s] reading manifest file '../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/SOURCES.txt'
+[1.528s] writing manifest file '../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/SOURCES.txt'
+[1.535s] running build
+[1.535s] running build_py
+[1.536s] running install
+[1.536s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[1.536s]   warnings.warn(
+[1.538s] running install_lib
+[1.546s] running install_data
+[1.546s] running install_egg_info
+[1.551s] removing '/home/mjy/openarm_ws_1/install/openarm_joint_state_pkg/lib/python3.10/site-packages/openarm_joint_state_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[1.557s] Copying ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info to /home/mjy/openarm_ws_1/install/openarm_joint_state_pkg/lib/python3.10/site-packages/openarm_joint_state_pkg-0.0.0-py3.10.egg-info
+[1.557s] running install_scripts
+[1.584s] Installing joint_state_subscriber script to /home/mjy/openarm_ws_1/install/openarm_joint_state_pkg/lib/openarm_joint_state_pkg
+[1.586s] writing list of installed files to '/home/mjy/openarm_ws_1/build/openarm_joint_state_pkg/install.log'
+[1.648s] Invoked command in '/home/mjy/openarm_ws_1/src/openarm_joint_state_pkg' returned '0': PYTHONPATH=/home/mjy/openarm_ws_1/install/openarm_joint_state_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/openarm_joint_state_pkg build --build-base /home/mjy/openarm_ws_1/build/openarm_joint_state_pkg/build install --prefix /home/mjy/openarm_ws_1/install/openarm_joint_state_pkg --record /home/mjy/openarm_ws_1/build/openarm_joint_state_pkg/install.log --single-version-externally-managed

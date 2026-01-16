@@ -1,0 +1,69 @@
+-- The C compiler identification is GNU 11.2.0
+-- The CXX compiler identification is GNU 11.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.2 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3.10 (found version "3.10.4") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/mjy/openarm_ws_1/build/openarm_moveit_config
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/ament_index/resource_index/package_run_dependencies/openarm_moveit_config
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/ament_index/resource_index/parent_prefix_path/openarm_moveit_config
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/environment/ament_prefix_path.sh
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/environment/ament_prefix_path.dsv
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/environment/path.sh
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/environment/path.dsv
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/local_setup.bash
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/local_setup.sh
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/local_setup.zsh
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/local_setup.dsv
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/package.dsv
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/ament_index/resource_index/packages/openarm_moveit_config
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/cmake/openarm_moveit_configConfig.cmake
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/cmake/openarm_moveit_configConfig-version.cmake
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/package.xml
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo.launch.py
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo_full.launch.py
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo_full_V2.launch.py
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo_joint.launch.py
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo_v2.launch.py
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/move_group.launch.py
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/moveit_rviz.launch.py
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/mujoco_demo.launch.py
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/openarm_gazebo_demo_v2.launch.py
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/rsp.launch.py
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/setup_assistant.launch.py
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/spawn_controllers.launch.py
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/static_virtual_joint_tfs.launch.py
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/warehouse_db.launch.py
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/initial_positions.yaml
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/joint_limits.yaml
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/kinematics.yaml
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/moveit.rviz
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/moveit_controllers.yaml
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/mujoco_openarm.urdf.xacro
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/mujoco_openarm_bimanual_cam.urdf
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/mujoco_ros2_control_effort.xacro
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/mujoco_ros2_control_position.xacro
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/mujoco_ros2_controllers.yaml
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.gazebo.ros2_control.xacro
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.gazebo.urdf.xacro
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.ros2_control.xacro
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.srdf
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.urdf.xacro
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm_bimanual_cam.urdf
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/pilz_cartesian_limits.yaml
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/ros2_controllers.yaml
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/sensors_3d.yaml
+-- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/.setup_assistant

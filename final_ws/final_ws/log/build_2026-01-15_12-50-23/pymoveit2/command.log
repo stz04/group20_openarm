@@ -1,0 +1,6 @@
+Invoking command in '/home/mjy/openarm_ws_1/build/pymoveit2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/mjy/openarm_ws_1/src/pymoveit2 -DCMAKE_INSTALL_PREFIX=/home/mjy/openarm_ws_1/install/pymoveit2
+Invoked command in '/home/mjy/openarm_ws_1/build/pymoveit2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/mjy/openarm_ws_1/src/pymoveit2 -DCMAKE_INSTALL_PREFIX=/home/mjy/openarm_ws_1/install/pymoveit2
+Invoking command in '/home/mjy/openarm_ws_1/build/pymoveit2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mjy/openarm_ws_1/build/pymoveit2 -- -j2 -l2
+Invoked command in '/home/mjy/openarm_ws_1/build/pymoveit2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mjy/openarm_ws_1/build/pymoveit2 -- -j2 -l2
+Invoking command in '/home/mjy/openarm_ws_1/build/pymoveit2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mjy/openarm_ws_1/build/pymoveit2
+Invoked command in '/home/mjy/openarm_ws_1/build/pymoveit2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mjy/openarm_ws_1/build/pymoveit2

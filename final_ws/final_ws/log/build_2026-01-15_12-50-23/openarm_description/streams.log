@@ -1,0 +1,119 @@
+[0.061s] Invoking command in '/home/mjy/openarm_ws_1/build/openarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mjy/openarm_ws_1/build/openarm_description -- -j2 -l2
+[0.589s] -- Found ament_cmake: 1.3.2 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.590s] [0mCMake Error: The current CMakeCache.txt directory /home/mjy/openarm_ws_1/build/openarm_description/CMakeCache.txt is different than the directory /home/mjy/openarm_ws/build/openarm_description where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[0.658s] -- Found ament_lint_auto: 0.12.4 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.804s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.804s] -- Added test 'lint_cmake' to check CMake code style
+[0.808s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.814s] -- Added test 'xmllint' to check XML markup files
+[0.816s] -- Configuring done
+[0.824s] -- Generating done
+[0.828s] -- Build files have been written to: /home/mjy/openarm_ws/build/openarm_description
+[0.903s] Invoked command in '/home/mjy/openarm_ws_1/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mjy/openarm_ws_1/build/openarm_description -- -j2 -l2
+[0.984s] Invoking command in '/home/mjy/openarm_ws_1/build/openarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mjy/openarm_ws_1/build/openarm_description
+[0.997s] -- Install configuration: ""
+[0.997s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/launch
+[0.997s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/launch/display_openarm.launch.py
+[0.997s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes
+[0.997s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm
+[0.997s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10
+[0.997s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual
+[1.000s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link7.stl
+[1.000s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link7.dae
+[1.000s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link0.dae
+[1.000s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link3.dae
+[1.000s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link4.stl
+[1.000s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link2.dae
+[1.000s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link1.dae
+[1.001s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link5.dae
+[1.001s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link6.stl
+[1.001s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link1.stl
+[1.001s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link5.stl
+[1.001s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link2.stl
+[1.001s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link3.stl
+[1.001s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link6.dae
+[1.001s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link0.stl
+[1.003s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link4.dae
+[1.003s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision
+[1.003s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link7_symp.stl
+[1.003s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link4_symp.stl
+[1.003s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link2_symp.stl
+[1.003s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link0_symp.stl
+[1.003s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link6_symp.stl
+[1.003s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link5_symp.stl
+[1.004s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link1_symp.stl
+[1.004s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link3_symp.stl
+[1.004s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/body
+[1.004s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/body/v10
+[1.004s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/body/v10/visual
+[1.004s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/body/v10/visual/body_link0.dae
+[1.008s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/body/v10/visual/body_link0.stl
+[1.008s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/body/v10/collision
+[1.008s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/body/v10/collision/body_link0_symp.stl
+[1.008s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/ee
+[1.008s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand
+[1.008s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/visual
+[1.008s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/visual/finger.dae
+[1.008s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/visual/finger.stl
+[1.008s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/visual/hand.dae
+[1.008s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/collision
+[1.009s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/collision/hand.stl
+[1.009s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/collision/finger.stl
+[1.009s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/rviz
+[1.009s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/rviz/bimanual.rviz
+[1.009s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/rviz/arm_only.rviz
+[1.009s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf
+[1.009s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/ros2_control
+[1.009s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/ros2_control/openarm.ros2_control.xacro
+[1.009s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/ros2_control/openarm.bimanual.ros2_control.xacro
+[1.009s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/arm
+[1.009s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/arm/openarm_macro.xacro
+[1.009s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/arm/openarm_arm.xacro
+[1.012s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/body
+[1.012s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/body/openarm_body_macro.xacro
+[1.012s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/body/openarm_body.xacro
+[1.012s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/robot
+[1.012s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/robot/openarm_robot.xacro
+[1.012s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/robot/openarm_fixed.urdf
+[1.012s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/robot/openarm.bimanual.urdf
+[1.012s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/robot/v10.urdf.xacro
+[1.012s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/ee
+[1.013s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/ee/ee_with_one_link.xacro
+[1.013s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/ee/openarm_hand_arguments.xacro
+[1.013s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/ee/openarm_hand.xacro
+[1.013s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/urdf/ee/openarm_hand_macro.xacro
+[1.013s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config
+[1.013s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/arm
+[1.013s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/arm/v10
+[1.019s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/arm/v10/joint_limits.yaml
+[1.021s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/arm/v10/kinematics_offset.yaml
+[1.021s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/arm/v10/inertials.yaml
+[1.021s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/arm/v10/kinematics_link.yaml
+[1.021s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/arm/v10/kinematics.yaml
+[1.021s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/hand
+[1.022s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/hand/openarm_hand
+[1.022s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/hand/openarm_hand/joint_limits.yaml
+[1.022s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/hand/openarm_hand/inertials.yaml
+[1.022s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/hand/openarm_hand/kinematics_link.yaml
+[1.022s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/hand/openarm_hand/kinematics.yaml
+[1.022s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/body
+[1.022s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/body/v10
+[1.023s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/body/v10/inertials.yaml
+[1.023s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/body/v10/kinematics_link.yaml
+[1.023s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/config/body/v10/kinematics.yaml
+[1.027s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/ament_index/resource_index/package_run_dependencies/openarm_description
+[1.027s] -- Installing: /home/mjy/openarm_ws/install/openarm_description/share/ament_index/resource_index/parent_prefix_path/openarm_description
+[1.028s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/environment/ament_prefix_path.sh
+[1.028s] -- Installing: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/environment/ament_prefix_path.dsv
+[1.028s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/environment/path.sh
+[1.028s] -- Installing: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/environment/path.dsv
+[1.028s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/local_setup.bash
+[1.028s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/local_setup.sh
+[1.028s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/local_setup.zsh
+[1.028s] -- Installing: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/local_setup.dsv
+[1.028s] -- Installing: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/package.dsv
+[1.028s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/ament_index/resource_index/packages/openarm_description
+[1.028s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/cmake/openarm_descriptionConfig.cmake
+[1.028s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/cmake/openarm_descriptionConfig-version.cmake
+[1.028s] -- Up-to-date: /home/mjy/openarm_ws/install/openarm_description/share/openarm_description/package.xml
+[1.028s] Invoked command in '/home/mjy/openarm_ws_1/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mjy/openarm_ws_1/build/openarm_description

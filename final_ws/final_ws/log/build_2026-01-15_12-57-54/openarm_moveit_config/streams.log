@@ -1,0 +1,75 @@
+[0.022s] Invoking command in '/home/mjy/openarm_ws_1/build/openarm_moveit_config': CMAKE_PREFIX_PATH=/home/mjy/openarm_ws_1/install/openarm_description:/home/mjy/openarm_ws_1/install/pymoveit2:/home/mjy/openarm_ws_1/install/openarm_moveit_config:/home/mjy/openarm_ws_1/install/openarm_joint_state_pkg:/opt/ros/humble /usr/bin/cmake /home/mjy/openarm_ws_1/src/openarm_moveit_config -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mjy/openarm_ws_1/install/openarm_moveit_config
+[0.156s] -- The C compiler identification is GNU 11.2.0
+[0.274s] -- The CXX compiler identification is GNU 11.2.0
+[0.288s] -- Detecting C compiler ABI info
+[0.425s] -- Detecting C compiler ABI info - done
+[0.442s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.442s] -- Detecting C compile features
+[0.443s] -- Detecting C compile features - done
+[0.460s] -- Detecting CXX compiler ABI info
+[0.614s] -- Detecting CXX compiler ABI info - done
+[0.626s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.626s] -- Detecting CXX compile features
+[0.626s] -- Detecting CXX compile features - done
+[0.630s] -- Found ament_cmake: 1.3.2 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.920s] -- Found Python3: /usr/bin/python3.10 (found version "3.10.4") found components: Interpreter 
+[1.020s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.223s] -- Configuring done
+[1.228s] -- Generating done
+[1.229s] -- Build files have been written to: /home/mjy/openarm_ws_1/build/openarm_moveit_config
+[1.239s] Invoked command in '/home/mjy/openarm_ws_1/build/openarm_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/mjy/openarm_ws_1/install/openarm_description:/home/mjy/openarm_ws_1/install/pymoveit2:/home/mjy/openarm_ws_1/install/openarm_moveit_config:/home/mjy/openarm_ws_1/install/openarm_joint_state_pkg:/opt/ros/humble /usr/bin/cmake /home/mjy/openarm_ws_1/src/openarm_moveit_config -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mjy/openarm_ws_1/install/openarm_moveit_config
+[1.239s] Invoking command in '/home/mjy/openarm_ws_1/build/openarm_moveit_config': CMAKE_PREFIX_PATH=/home/mjy/openarm_ws_1/install/openarm_description:/home/mjy/openarm_ws_1/install/pymoveit2:/home/mjy/openarm_ws_1/install/openarm_moveit_config:/home/mjy/openarm_ws_1/install/openarm_joint_state_pkg:/opt/ros/humble /usr/bin/cmake --build /home/mjy/openarm_ws_1/build/openarm_moveit_config -- -j2 -l2
+[1.312s] Invoked command in '/home/mjy/openarm_ws_1/build/openarm_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/mjy/openarm_ws_1/install/openarm_description:/home/mjy/openarm_ws_1/install/pymoveit2:/home/mjy/openarm_ws_1/install/openarm_moveit_config:/home/mjy/openarm_ws_1/install/openarm_joint_state_pkg:/opt/ros/humble /usr/bin/cmake --build /home/mjy/openarm_ws_1/build/openarm_moveit_config -- -j2 -l2
+[1.344s] Invoking command in '/home/mjy/openarm_ws_1/build/openarm_moveit_config': CMAKE_PREFIX_PATH=/home/mjy/openarm_ws_1/install/openarm_description:/home/mjy/openarm_ws_1/install/pymoveit2:/home/mjy/openarm_ws_1/install/openarm_moveit_config:/home/mjy/openarm_ws_1/install/openarm_joint_state_pkg:/opt/ros/humble /usr/bin/cmake --install /home/mjy/openarm_ws_1/build/openarm_moveit_config
+[1.368s] -- Install configuration: "Release"
+[1.368s] -- Execute custom install script
+[1.368s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/ament_index/resource_index/package_run_dependencies/openarm_moveit_config
+[1.389s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/ament_index/resource_index/parent_prefix_path/openarm_moveit_config
+[1.394s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/environment/ament_prefix_path.sh
+[1.404s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/environment/ament_prefix_path.dsv
+[1.415s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/environment/path.sh
+[1.429s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/environment/path.dsv
+[1.441s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/local_setup.bash
+[1.459s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/local_setup.sh
+[1.484s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/local_setup.zsh
+[1.495s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/local_setup.dsv
+[1.508s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/package.dsv
+[1.519s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/ament_index/resource_index/packages/openarm_moveit_config
+[1.532s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/cmake/openarm_moveit_configConfig.cmake
+[1.553s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/cmake/openarm_moveit_configConfig-version.cmake
+[1.574s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/package.xml
+[1.588s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo.launch.py
+[1.599s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo_full.launch.py
+[1.611s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo_full_V2.launch.py
+[1.622s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo_joint.launch.py
+[1.630s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo_v2.launch.py
+[1.642s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/move_group.launch.py
+[1.660s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/moveit_rviz.launch.py
+[1.681s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/mujoco_demo.launch.py
+[1.698s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/openarm_gazebo_demo_v2.launch.py
+[1.721s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/rsp.launch.py
+[1.735s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/setup_assistant.launch.py
+[1.749s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/spawn_controllers.launch.py
+[1.772s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/static_virtual_joint_tfs.launch.py
+[1.809s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/launch/warehouse_db.launch.py
+[1.821s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/initial_positions.yaml
+[1.834s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/joint_limits.yaml
+[1.857s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/kinematics.yaml
+[1.887s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/moveit.rviz
+[1.896s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/moveit_controllers.yaml
+[1.908s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/mujoco_openarm.urdf.xacro
+[1.923s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/mujoco_openarm_bimanual_cam.urdf
+[1.933s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/mujoco_ros2_control_effort.xacro
+[1.941s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/mujoco_ros2_control_position.xacro
+[1.958s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/mujoco_ros2_controllers.yaml
+[1.970s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.gazebo.ros2_control.xacro
+[1.979s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.gazebo.urdf.xacro
+[1.991s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.ros2_control.xacro
+[2.001s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.srdf
+[2.010s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.urdf.xacro
+[2.024s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm_bimanual_cam.urdf
+[2.033s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/pilz_cartesian_limits.yaml
+[2.046s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/ros2_controllers.yaml
+[2.057s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/config/sensors_3d.yaml
+[2.068s] -- Symlinking: /home/mjy/openarm_ws_1/install/openarm_moveit_config/share/openarm_moveit_config/.setup_assistant
+[2.084s] Invoked command in '/home/mjy/openarm_ws_1/build/openarm_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/mjy/openarm_ws_1/install/openarm_description:/home/mjy/openarm_ws_1/install/pymoveit2:/home/mjy/openarm_ws_1/install/openarm_moveit_config:/home/mjy/openarm_ws_1/install/openarm_joint_state_pkg:/opt/ros/humble /usr/bin/cmake --install /home/mjy/openarm_ws_1/build/openarm_moveit_config

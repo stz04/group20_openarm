@@ -1,0 +1,10 @@
+camera:
+  ros__parameters:
+    camera_name:"depth_camera"
+    image_width:640
+    image_height:480
+    horizontal_fov:1.047
+    update_rate:30.0
+    clip:
+      near:0.1
+      far:10.0
